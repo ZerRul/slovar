@@ -81,6 +81,13 @@ p.muted{color:var(--muted);font-size:14px;margin:6px 0}
   .item{grid-template-columns:1fr;gap:2px}
   .btn{min-width:0;flex:1}
   .card{padding:22px 14px}
+  nav{width:100%;gap:2px}
+  nav button{flex:1 1 auto;padding:10px 2px;font-size:clamp(12px,3.7vw,16px);white-space:nowrap}
+  .row>.seg{display:grid;grid-template-columns:1fr 1fr;width:100%}
+  .seg button{padding:10px 6px}
+  .seg button:nth-child(2n){border-right:0}
+  .seg button:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  #tab-train .hint{display:none}
 }
 </style>
 </head>
